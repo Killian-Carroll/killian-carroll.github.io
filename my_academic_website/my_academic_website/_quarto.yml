@@ -3,6 +3,13 @@ project:
   resources: 
         - CV.pdf
         - consumption_monitor.html
+        - consumption_domestic_pos.html
+        - consumption_domestic_remote.html
+        - consumption_domestic.html
+        - consumption_international.html
+        - consumption_international_remote.html
+        - consumption_online.html
+        - consumption_annual.html
   output-dir: _site
   
 website:
